@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Content Studio</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">✦ AI Content Studio</div>
+        <span class="status">● AI Agents Ready</span>
+    </header>
+
+    <main>
+        <section class="hero">
+            <span class="tag">CREWAI POWERED PLATFORM</span>
+            <h1>Research. Create. <span>Publish.</span></h1>
+            <p>
+                Your intelligent content team researches topics,
+                creates professional articles and reviews quality.
+            </p>
+        </section>
+
+        <section class="generator">
+            <label for="topic">Enter Your Research Topic</label>
+
+            <textarea
+                id="topic"
+                placeholder="e.g. Impact of Artificial Intelligence in Healthcare"
+            ></textarea>
+
+            <button id="generateBtn" onclick="generateContent()">
+                Generate Article →
+            </button>
+
+            <div id="loading" class="loading hidden">
+                <div class="spinner"></div>
+                <p>Our AI agents are working together...</p>
+                <small>Researching → Planning → Writing → Reviewing</small>
+            </div>
+        </section>
+
+        <section class="agents">
+            <h2>Meet Your AI Team</h2>
+
+            <div class="agent-grid">
+                <div class="agent-card">
+                    <div class="agent-icon">🔎</div>
+                    <h3>Research Agent</h3>
+                    <p>Finds relevant information and insights.</p>
+                </div>
+
+                <div class="agent-card">
+                    <div class="agent-icon">📋</div>
+                    <h3>Content Strategist</h3>
+                    <p>Plans the outline and target audience.</p>
+                </div>
+
+                <div class="agent-card">
+                    <div class="agent-icon">✍️</div>
+                    <h3>Content Writer</h3>
+                    <p>Creates engaging professional articles.</p>
+                </div>
+
+                <div class="agent-card">
+                    <div class="agent-icon">✅</div>
+                    <h3>Content Reviewer</h3>
+                    <p>Reviews and improves the final content.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="resultSection" class="result hidden">
+            <div class="result-header">
+                <h2>Generated Content Report</h2>
+                <button onclick="downloadReport()">Download Report</button>
+            </div>
+
+            <div id="report"></div>
+        </section>
+
+        <div id="error" class="error hidden"></div>
+    </main>
+
+    <footer>
+        Built with CrewAI, Groq and FastAPI
+    </footer>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
